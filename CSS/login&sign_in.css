@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.left img {
+  width: 500px;
+  margin-bottom: 30px;
+}
+
+.left h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.dots span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: #ddd;
+  border-radius: 50%;
+  margin: 5px;
+}
+
+.dots .active {
+  background: #c79a2b;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 50%;
+  background: #d2d2b2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  width: 400px;
+}
+
+.form-box h1 {
+  margin-bottom: 10px;
+}
+
+.form-box p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 15px 35px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+input:focus {
+  border-color: #05ce48;
+  outline: none;
+}
+
+.btn-signin, .btn-login {
+  width: 100px;
+  padding: 12px;
+  background: rgb(238, 158, 10);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn-signin, .btn-login:hover{
+  background-color: rgb(116, 77, 5);
+}
+
+.divider {
+  text-align: center;
+  margin: 10px 0;
+  color: #999;
+}
+
+.social {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.social button {
+  width: 48%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.facebook {
+  color: #ffffff;
+  background-color: #2750a0;
+  font-weight: bold;
+}
+.google {
+  color: #ffffff;
+  background-color: #fbbc05;
+  font-weight: bold;
+}
+
+.forgot {
+  display: block;
+  text-align: center;
+  color: rgb(37, 87, 238);
+  margin-bottom: 15px;
+  text-decoration: none;
+}
+
+.register {
+  text-align: center;
+  font-size: 14px;
+}
+
+.register a {
+  color: rgb(37, 87, 238);
+  text-decoration: none;
+}
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 20px;
+  color: #999;
+}
+
+/* =========icon========= */
+
+.fa-key, .fa-user{
+  display: flex;
+  position: relative;
+  left: 10px;
+  top: -48px;
+  color: #808080;
+}

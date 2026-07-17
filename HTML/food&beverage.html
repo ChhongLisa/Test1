@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/food&drink.css">
+    <link rel="stylesheet" href="./../CSS/Responsive/dash-respon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <!-- =======layout Sidebar & Main Content========= -->
+    <div class="container">
+
+        <div class="sidebar">
+            <div class="bar-logo">
+                <h2 style="color:rgb(251, 178, 42);" class="img-logo">Food & Beverage</h2>
+            </div>
+            <hr>
+            <!-- ====menu dashboard=== -->
+            <nav class="manu-dashbaord">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="food&beverage.html">Food & Beverage</a>
+                <a href="#">Message</a>
+                <a href="#">Bills</a>
+                <a href="#">Settings</a>
+            </nav>
+
+            <hr>
+
+            <!-- ====box upgrade==== -->
+            <div class="box-upgrade">
+                <h4 class="text-upgrade">Upgrade your <br> Account to get free <br>Voucher</h4>
+
+                <button class="btn-upgrade">Upgrade</button>
+            </div>
+
+            <!-- ======btn Logout==== -->
+            <div class="bar-logout">
+                <button class="btn-logout"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</button>
+            </div>
+
+        </div>
+
+        <!-- =======Main========= -->
+        <section class="main">
+           
+            <div class="bar-popular">
+                <button class="text-category btn-change"><a href="" class="underline-none">Food</a></button>
+                <button class="text-category btn-change"><a href="" class="underline-none">Beverage</a></button>
+                <div class="popular">  
+                        <div class="big-cards" id="foodContainer"></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="barProfile">
+            <span class="bar-profile">
+                <i class="fa-solid fa-comment"></i>
+                <i class="fa-solid fa-bell"></i>
+                <i class="fa-solid fa-gear"></i>
+                <img src="./../img/Profile.jpg" alt="" class="picProfile">
+            </span>
+            <h2>Your Banlance</h2>
+            <div class="box-balance">
+                <div class="bg-balance">
+                    <p>Banlance</p>
+                    <h2 class="getMoney"></h2>
+                </div>
+                <div class="topUp">
+                    <i class="fa-solid fa-upload box"></i>
+                    <p class="c-gray">Top up</p>
+                </div>
+                <div class="topUp">
+                    <i class="fa-solid fa-money-bill-transfer pointer box"></i>
+                    <p class="c-gray">Transfer</p>
+                </div>
+            </div>
+
+            <h4>Your Address</h4>
+            <span class="bar-address">
+                <p>address</p>
+                <button class="btn-change">change</button>
+            </span>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            <span class="btn">
+                <button class="btn-detail">Add Details</button>
+                <button class="btn-note">Add Note</button>
+            </span>
+        </div>
+    </div>
+
+    <!-- ===========Popup box alert =========== -->
+    <div class="overlay">
+        <div class="popup">
+            <i class="fa-solid fa-xmark"></i>
+            <div class="alert-grid">
+                <div class="big-cardInfo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2HkLfr_ow8bluJ4GNTSLOSbXx4dH-a5FweQ&s"
+                        class="image-menu-info" alt="">
+                    <span class="star">
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                    </span>
+                    <p class="name-product">Chicken Burger</p>
+                    <span class="col-price">
+                        <h3 class="text-price"><span style="color: rgb(251, 178, 42);">$</span>5.59</h3>
+                    </span>
+                </div>
+                <div class="input-info">
+                    <h3>Enter Your Information</h3>
+                    <form>
+                        <input type="text" class="name" placeholder="Enter Your Name"><br>
+                        <input type="text" class="numPhone" placeholder="Enter Your Phone Number"><br>
+                        <input type="text" class="location" placeholder="Enter Your Location"><br>
+                    </form>
+                    <button class="order">Order</button>
+                </div>
+            </div>
+        </div>
+        <div class="popup">
+            <i class="fa-solid fa-xmark"></i>
+            <div class="alert-grid">
+                <div class="big-cardInfo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2HkLfr_ow8bluJ4GNTSLOSbXx4dH-a5FweQ&s"
+                        class="image-menu-info" alt="">
+                    <span class="star">
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                    </span>
+                    <p class="name-product">Fish Burger</p>
+                    <span class="col-price">
+                        <h3 class="text-price"><span style="color: rgb(251, 178, 42);">$</span>5.59</h3>
+                    </span>
+                </div>
+                <div class="input-info">
+                    <h3>Enter Your Information</h3>
+                    <form>
+                        <input type="text" class="name" placeholder="Enter Your Name"><br>
+                        <input type="text" class="numPhone" placeholder="Enter Your Phone Number"><br>
+                        <input type="text" class="location" placeholder="Enter Your Location"><br>
+                    </form>
+                    <button class="order">Order</button>
+                </div>
+            </div>
+        </div>
+        <div class="popup">
+            <i class="fa-solid fa-xmark"></i>
+            <div class="alert-grid">
+                <div class="big-cardInfo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuupbcxBs4R8PPhx2jACy3NGpsW7rHVFseQ&s"
+                        class="image-menu-info" alt="">
+                    <span class="star">
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                        <i class="fa-solid fa-star color-orange"></i>
+                    </span>
+                    <p class="name-product">Beef Burger</p>
+                    <span class="col-price">
+                        <h3 class="text-price"><span style="color: rgb(251, 178, 42);">$</span>5.59</h3>
+                    </span>
+                </div>
+                <div class="input-info">
+                    <h3>Enter Your Information</h3>
+                    <form>
+                        <input type="text" class="name" placeholder="Enter Your Name"><br>
+                        <input type="text" class="numPhone" placeholder="Enter Your Phone Number"><br>
+                        <input type="text" class="location" placeholder="Enter Your Location"><br>
+                    </form>
+                    <button class="order">Order</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========Qr=========== -->
+        <div class="qr">
+            <img src="./../img/qr.jpg" alt="" class="image-qr">
+            <p>Thank you for Order</p>
+            <button class="finished">Finished</button>
+        </div>
+        <div class="qr">
+            <img src="./../img/qr.jpg" alt="" class="image-qr">
+            <p>Thank you for Order</p>
+            <button class="finished">Finished</button>
+        </div>
+        <div class="qr">
+            <img src="./../img/qr.jpg" alt="" class="image-qr">
+            <p>Thank you for Order</p>
+            <button class="finished">Finished</button>
+        </div>
+    </div>
+    <!-- =======box alert input money====== -->
+     <div class="inputMoney">
+        <h1>Input Your Money</h1>
+        <input type="number" class="money"><br>
+        <button class="okay">Okay</button>
+     </div>
+    <script src="./../JavaScript/food&beverage.js"></script>
+</body>
+
+</html>

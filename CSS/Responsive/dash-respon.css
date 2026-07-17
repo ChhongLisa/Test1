@@ -1,0 +1,53 @@
+@media (max-width: 1024px) {
+  .container {
+    grid-template-columns: 200px 1fr;
+  }
+
+  .barProfile {
+    display: none;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .pic-topup {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .sidebar {
+    border-radius: 15px;
+  }
+
+  .main {
+    grid-template-rows: auto;
+  }
+
+  .search-bar {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    left: 0;
+    top: 0;
+  }
+
+  .pic-topup {
+    width: 100%;
+  }
+
+  .bar-logout {
+    position: static;
+    width: 100%;
+    justify-content: center;
+  }
+}

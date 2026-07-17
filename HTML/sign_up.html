@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/CSS/login&sign_in.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Sign Up</title>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+      <div class="illustration">
+        <img src="/img/food.png" alt="illustration">
+      </div>
+      <h2>Manage sales, inventory<br>and other transactions</h2>
+      <div class="dots">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+      <div class="form-box">
+        <h1>Sign Up</h1>
+        <p>Please sign in to continue</p>
+
+        <!-- ===form input User&password===== -->
+        <form>
+          <input type="text" id="username" placeholder="Username"><i class="fa-solid fa-user"></i><br>
+          <p class="userError" style="color: red;"></p>
+          <input type="password" id="password" placeholder="Password"><i class="fa-solid fa-key"></i><br>
+          <p class="passError" style="color: red;"></p>
+          <input type="password" id="comfirmPassword" placeholder="Confirm Password"><i class="fa-solid fa-key"></i><br>
+          <p class="cPassError" style="color: red;"></p>
+        </form>
+        <button class="btn-signin">Sign in</button>
+
+        <!-- =========================== -->
+        <div class="divider">or</div>
+        <div class="social">
+          <button class="facebook">Add Facebook account</button>
+          <button class="google">Add Google account</button>
+        </div>
+
+        <a href="#" class="forgot">Forgot password?</a>
+
+        <p class="register">
+          Don't have an account?
+          <a href="#">Go to Registration</a>
+        </p>
+
+        <p class="footer">© 2026 Assignment team</p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+<script src="/JavaScript/sign_in.js"></script>
+</html>
